@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Coisas Xstranhas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Coisas Xstranhas</h1>
+
+<div id="login">
+<h2>Entrar</h2>
+<input id="user" placeholder="Usuário">
+<input id="pass" type="password" placeholder="Senha">
+<button onclick="login()">Entrar</button>
+</div>
+
+<div id="app" style="display:none;">
+
+<h2>Ficha de Personagem</h2>
+
+<label>Nome</label>
+<input id="nome">
+
+<label>Classe</label>
+<input id="classe">
+
+<label>Raça</label>
+<input id="raca">
+
+<label>Nível</label>
+<input id="nivel" type="number" value="1">
+
+<h3>Atributos</h3>
+
+<div class="atributo">
+Força
+<input id="forca" type="number" value="10">
+<button onclick="rolar('forca')">🎲</button>
+<span id="modforca"></span>
+</div>
+
+<div class="atributo">
+Destreza
+<input id="destreza" type="number" value="10">
+<button onclick="rolar('destreza')">🎲</button>
+<span id="moddestreza"></span>
+</div>
+
+<div class="atributo">
+Constituição
+<input id="constituicao" type="number" value="10">
+<button onclick="rolar('constituicao')">🎲</button>
+<span id="modconstituicao"></span>
+</div>
+
+<div class="atributo">
+Inteligência
+<input id="inteligencia" type="number" value="10">
+<button onclick="rolar('inteligencia')">🎲</button>
+<span id="modinteligencia"></span>
+</div>
+
+<div class="atributo">
+Sabedoria
+<input id="sabedoria" type="number" value="10">
+<button onclick="rolar('sabedoria')">🎲</button>
+<span id="modsabedoria"></span>
+</div>
+
+<div class="atributo">
+Carisma
+<input id="carisma" type="number" value="10">
+<button onclick="rolar('carisma')">🎲</button>
+<span id="modcarisma"></span>
+</div>
+
+<h3>Rolagem Livre</h3>
+
+<input id="dados" placeholder="ex: 2d6+3">
+<button onclick="rolarCustom()">Rolar</button>
+
+<h3>Resultado</h3>
+<div id="resultado"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
