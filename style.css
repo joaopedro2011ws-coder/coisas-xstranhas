@@ -1,0 +1,29 @@
+body{
+background:black;
+color:white;
+font-family:serif;
+padding:30px;
+}
+
+h1{
+color:red;
+text-align:center;
+}
+
+input{
+display:block;
+margin:5px 0;
+padding:5px;
+}
+
+button{
+background:red;
+color:white;
+border:none;
+padding:6px 10px;
+cursor:pointer;
+}
+
+.atributo{
+margin-bottom:10px;
+}
